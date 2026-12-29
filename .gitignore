@@ -1,0 +1,19 @@
+# Visual Studio / VS Code / altri editor
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+
+# File di sistema (Windows e macOS)
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Log e file temporanei
+*.log
+*.tmp
+
+# Segreti: non pubblicarli mai
+.env
+.env.*
